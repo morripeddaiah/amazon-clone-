@@ -1,0 +1,33 @@
+.home{
+    background:#eaeded;
+    min-height:100vh;
+}
+
+.searchBar{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    padding:20px;
+    flex-wrap:wrap;
+}
+
+.searchBar input,
+.searchBar select{
+    padding:10px;
+    width:220px;
+}
+
+.searchBar button{
+    background:#ff9900;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
