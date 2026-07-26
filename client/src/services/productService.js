@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const API = "http://localhost:5000/api/products";
+const API = `${API_BASE_URL}/api/products`;
 
 export const getProducts = async (params = {}) => {
   const response = await axios.get(API, { params });

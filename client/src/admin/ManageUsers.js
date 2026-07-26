@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
 function ManageUsers() {
   const [users, setUsers] = useState([]);
@@ -10,7 +11,7 @@ function ManageUsers() {
 
   const loadUsers = async () => {
     try {
-      const res = await axios.get("http://localhost:5000/api/auth/users");
+      const res = await axios.get(`${API_BASE_URL}/api/auth/users`);
       setUsers(res.data);
     } catch (err) {
       console.log(err);

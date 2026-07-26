@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const API = "http://localhost:5000/api/reviews";
+const API = `${API_BASE_URL}/api/reviews`;
 
 // Get Reviews of a Product
 export const getReviews = async (productId) => {
